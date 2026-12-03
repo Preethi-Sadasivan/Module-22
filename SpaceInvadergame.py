@@ -132,7 +132,7 @@ while running:
     # 5 = 5 + -0.1 -> 5 = 5 - 0.1
     # 5 = 5 + 0.1
 
-    playerX += playerX_change
+    playerX += playerX_change      
     if playerX <= 0:
         playerX = 0
     elif playerX >= 736:
